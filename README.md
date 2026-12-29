@@ -22,10 +22,21 @@ Naive scrapers only read `Shopify.theme.name` and report `"Brand-Custom-2026 (Cu
 
 ---
 
-## Official `Shopify.theme.theme_store_id` Reference Table
+## Official `Shopify.theme.theme_store_id` Reference Table (88 Verified IDs)
 
 | `theme_store_id` | Official Shopify Theme | Developer | Architecture | Tier |
 | :--- | :--- | :--- | :--- | :--- |
+| `2481` | **Horizon** | Shopify | Horizon Theme-Blocks | Free Official |
+| `2699` | **Trade** | Shopify | Online Store 2.0 (B2B) | Free Official |
+| `3620` | **Pitch** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3621` | **Atelier** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3622` | **Fabric** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3623` | **Dwell** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3624` | **Heritage** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3625` | **Ritual** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3626` | **Savor** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3627` | **Tinker** | Shopify | Horizon Theme-Blocks | Free Official |
+| `3628` | **Vessel** | Shopify | Horizon Theme-Blocks | Free Official |
 | `887` | **Dawn** | Shopify | Online Store 2.0 | Free Official |
 | `1356` | **Sense** | Shopify | Online Store 2.0 | Free Official |
 | `1357` | **Craft** | Shopify | Online Store 2.0 | Free Official |

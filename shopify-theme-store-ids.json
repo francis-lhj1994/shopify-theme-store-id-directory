@@ -1,75 +1,1081 @@
 {
-  "schemaVersion": "2026.12",
+  "schemaVersion": "2026.12.v1.1",
   "maintainer": "LaunchFast Technologies (https://launchfastinco.com/themeradar/)",
   "chromeExtensionUrl": "https://chromewebstore.google.com/detail/theme-detector-app-finder/cogphemnhdacnmidghkchippldoagkdn",
+  "counts": {
+    "officialShopifyThemeStoreIds": 88,
+    "offStoreShopifySchemas": 24,
+    "wordpressParentFrameworks": 40
+  },
   "officialShopifyThemeStoreIds": {
-    "380": { "name": "Brooklyn", "developer": "Shopify", "architecture": "Vintage", "tier": "Free (Legacy)" },
-    "568": { "name": "Symmetry", "developer": "Clean Canvas", "architecture": "OS 2.0", "tier": "Paid" },
-    "578": { "name": "Venture", "developer": "Shopify", "architecture": "Vintage", "tier": "Free (Legacy)" },
-    "601": { "name": "Envy", "developer": "Eight Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "606": { "name": "Focal", "developer": "Maestrooo", "architecture": "OS 2.0", "tier": "Paid" },
-    "653": { "name": "Canopy", "developer": "Clean Canvas", "architecture": "OS 2.0", "tier": "Paid" },
-    "657": { "name": "Enterprise", "developer": "Clean Canvas", "architecture": "OS 2.0", "tier": "Paid" },
-    "679": { "name": "Minimal", "developer": "Shopify", "architecture": "Vintage", "tier": "Free (Legacy)" },
-    "730": { "name": "Empire", "developer": "Pixel Union", "architecture": "OS 2.0", "tier": "Paid" },
-    "735": { "name": "Supply", "developer": "Shopify", "architecture": "Vintage", "tier": "Free (Legacy)" },
-    "739": { "name": "Pipeline", "developer": "Groupthought", "architecture": "OS 2.0", "tier": "Paid" },
-    "766": { "name": "Narrative", "developer": "Shopify", "architecture": "Vintage", "tier": "Free (Legacy)" },
-    "775": { "name": "Palo Alto", "developer": "Presidio Creative", "architecture": "OS 2.0", "tier": "Paid" },
-    "796": { "name": "Debut", "developer": "Shopify", "architecture": "Vintage", "tier": "Free (Legacy)" },
-    "829": { "name": "Testament", "developer": "We Are Underground", "architecture": "OS 2.0", "tier": "Paid" },
-    "847": { "name": "Motion", "developer": "Archetype Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "855": { "name": "Prestige", "developer": "Maestrooo", "architecture": "OS 2.0", "tier": "Paid" },
-    "857": { "name": "Impulse", "developer": "Archetype Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "868": { "name": "Broadcast", "developer": "Invisible Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "871": { "name": "Warehouse", "developer": "Maestrooo", "architecture": "OS 2.0", "tier": "Paid" },
-    "885": { "name": "Expanse", "developer": "Archetype Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "887": { "name": "Dawn", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1198": { "name": "Spark", "developer": "Fluorescent Design Inc.", "architecture": "OS 2.0", "tier": "Paid" },
-    "1356": { "name": "Sense", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1357": { "name": "Craft", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1363": { "name": "Crave", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1368": { "name": "Refresh", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1399": { "name": "Impact", "developer": "Maestrooo", "architecture": "OS 2.0", "tier": "Paid" },
-    "1414": { "name": "Blum", "developer": "SalesHunterThemes", "architecture": "OS 2.0", "tier": "Paid" },
-    "1420": { "name": "Stiletto", "developer": "Fluorescent Design Inc.", "architecture": "OS 2.0", "tier": "Paid" },
-    "1431": { "name": "Spotlight", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1434": { "name": "Taste", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1436": { "name": "Fetch", "developer": "Archetype Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "1464": { "name": "Reforma", "developer": "Fuel Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "1476": { "name": "Be Yours", "developer": "RoarTheme", "architecture": "OS 2.0", "tier": "Paid" },
-    "1499": { "name": "Studio", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1500": { "name": "Ride", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1532": { "name": "Gem", "developer": "Archetype Themes", "architecture": "OS 2.0", "tier": "Paid" },
-    "1567": { "name": "Origin", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" },
-    "1571": { "name": "Publisher", "developer": "Shopify", "architecture": "OS 2.0", "tier": "Free Official" }
+    "380": {
+      "name": "Brooklyn (Legacy)",
+      "developer": "Shopify",
+      "architecture": "Vintage",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dawn"
+    },
+    "459": {
+      "name": "Vantage",
+      "developer": "We Are Underground",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($280)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/vantage"
+    },
+    "566": {
+      "name": "Atlantic",
+      "developer": "Pixel Union",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($280)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/atlantic"
+    },
+    "568": {
+      "name": "Symmetry",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/symmetry"
+    },
+    "578": {
+      "name": "Venture (Legacy)",
+      "developer": "Shopify",
+      "architecture": "Vintage",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dawn"
+    },
+    "601": {
+      "name": "Envy",
+      "developer": "Eight Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/envy"
+    },
+    "606": {
+      "name": "Blockshop",
+      "developer": "Troop Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($340)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/blockshop"
+    },
+    "652": {
+      "name": "Startup",
+      "developer": "Pixel Union",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($240)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/startup"
+    },
+    "653": {
+      "name": "Canopy",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($390)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/canopy"
+    },
+    "657": {
+      "name": "Alchemy",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($340)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/alchemy"
+    },
+    "677": {
+      "name": "Showcase",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/showcase"
+    },
+    "679": {
+      "name": "Minimal (Legacy)",
+      "developer": "Shopify",
+      "architecture": "Vintage",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dawn"
+    },
+    "686": {
+      "name": "Icon",
+      "developer": "We Are Underground",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($280)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/icon"
+    },
+    "688": {
+      "name": "Parallax",
+      "developer": "Out of the Sandbox",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($240)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/parallax"
+    },
+    "705": {
+      "name": "Pacific",
+      "developer": "Pixel Union",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($240)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/pacific"
+    },
+    "714": {
+      "name": "Focal",
+      "developer": "Maestrooo",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/focal"
+    },
+    "718": {
+      "name": "Grid",
+      "developer": "Pixel Union",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($260)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/grid"
+    },
+    "725": {
+      "name": "Kingdom",
+      "developer": "Krown Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($260)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/kingdom"
+    },
+    "730": {
+      "name": "Empire",
+      "developer": "Pixel Union",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($340)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/empire"
+    },
+    "735": {
+      "name": "District",
+      "developer": "Style Hatch",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($240)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/district"
+    },
+    "739": {
+      "name": "Pipeline",
+      "developer": "Groupthought",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/pipeline"
+    },
+    "765": {
+      "name": "Maker",
+      "developer": "Troop Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($340)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/maker"
+    },
+    "766": {
+      "name": "Narrative (Legacy)",
+      "developer": "Shopify",
+      "architecture": "Vintage",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dawn"
+    },
+    "775": {
+      "name": "Palo Alto",
+      "developer": "Presidio Creative",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/palo-alto"
+    },
+    "796": {
+      "name": "Debut (Legacy)",
+      "developer": "Shopify",
+      "architecture": "Vintage",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dawn"
+    },
+    "798": {
+      "name": "Lorenza",
+      "developer": "Fluorescent",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/lorenza"
+    },
+    "801": {
+      "name": "Flow",
+      "developer": "Eight Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/flow"
+    },
+    "829": {
+      "name": "Testament",
+      "developer": "We Are Underground",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/testament"
+    },
+    "836": {
+      "name": "Venue",
+      "developer": "Safe As Milk",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/venue"
+    },
+    "842": {
+      "name": "Split",
+      "developer": "Krown Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($300)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/split"
+    },
+    "847": {
+      "name": "Motion",
+      "developer": "Archetype Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/motion"
+    },
+    "849": {
+      "name": "Modular",
+      "developer": "Presidio Creative",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($340)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/modular"
+    },
+    "855": {
+      "name": "Prestige",
+      "developer": "Maestrooo",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/prestige"
+    },
+    "857": {
+      "name": "Impulse",
+      "developer": "Archetype Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/impulse"
+    },
+    "859": {
+      "name": "Cascade",
+      "developer": "Switch",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/cascade"
+    },
+    "863": {
+      "name": "Boost",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/boost"
+    },
+    "864": {
+      "name": "Story",
+      "developer": "Groupthought",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/story"
+    },
+    "868": {
+      "name": "Broadcast",
+      "developer": "Invisible Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/broadcast"
+    },
+    "871": {
+      "name": "Warehouse",
+      "developer": "Maestrooo",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/warehouse"
+    },
+    "872": {
+      "name": "Streamline",
+      "developer": "Archetype Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/streamline"
+    },
+    "885": {
+      "name": "Expanse",
+      "developer": "Archetype Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/expanse"
+    },
+    "887": {
+      "name": "Dawn",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dawn"
+    },
+    "903": {
+      "name": "Highlight",
+      "developer": "Krown Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($280)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/highlight"
+    },
+    "910": {
+      "name": "Baseline",
+      "developer": "Switch",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/baseline"
+    },
+    "1198": {
+      "name": "Spark",
+      "developer": "Fluorescent",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/spark"
+    },
+    "1356": {
+      "name": "Sense",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/sense"
+    },
+    "1357": {
+      "name": "Craft",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/craft"
+    },
+    "1363": {
+      "name": "Crave",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/crave"
+    },
+    "1368": {
+      "name": "Refresh",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/refresh"
+    },
+    "1399": {
+      "name": "Impact",
+      "developer": "Maestrooo",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/impact"
+    },
+    "1420": {
+      "name": "Stiletto",
+      "developer": "Fluorescent",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/stiletto"
+    },
+    "1431": {
+      "name": "Spotlight",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/spotlight"
+    },
+    "1434": {
+      "name": "Taste",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/taste"
+    },
+    "1436": {
+      "name": "Fetch",
+      "developer": "Archetype Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/fetch"
+    },
+    "1476": {
+      "name": "Be Yours",
+      "developer": "RoarTheme",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/be-yours"
+    },
+    "1499": {
+      "name": "Colorblock",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/colorblock"
+    },
+    "1500": {
+      "name": "Ride",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/ride"
+    },
+    "1567": {
+      "name": "Origin",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/origin"
+    },
+    "1571": {
+      "name": "Publisher",
+      "developer": "Shopify",
+      "architecture": "OS 2.0",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/publisher"
+    },
+    "1578": {
+      "name": "Mode",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/mode"
+    },
+    "1608": {
+      "name": "Athens",
+      "developer": "Truly Fine Pixels",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/athens"
+    },
+    "1609": {
+      "name": "Xtra",
+      "developer": "Someone You Know",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($350)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/xtra"
+    },
+    "1651": {
+      "name": "Local",
+      "developer": "Krown Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/local"
+    },
+    "1657": {
+      "name": "Enterprise",
+      "developer": "Clean Canvas",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/enterprise"
+    },
+    "1762": {
+      "name": "Reformation",
+      "developer": "Fuel Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/reformation"
+    },
+    "1826": {
+      "name": "Combine",
+      "developer": "Krown Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/combine"
+    },
+    "1839": {
+      "name": "Blum",
+      "developer": "SalesHunterThemes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($210)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/blum"
+    },
+    "1926": {
+      "name": "Sahara",
+      "developer": "DigiFist",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($350)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/sahara"
+    },
+    "2053": {
+      "name": "Vision",
+      "developer": "Fuel Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/vision"
+    },
+    "2164": {
+      "name": "Electro",
+      "developer": "SalesHunterThemes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($250)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/electro"
+    },
+    "2186": {
+      "name": "Maranello",
+      "developer": "Truly Fine Pixels",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/maranello"
+    },
+    "2222": {
+      "name": "Gem",
+      "developer": "Archetype Themes",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($400)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/gem"
+    },
+    "2412": {
+      "name": "Concept",
+      "developer": "RoarTheme",
+      "architecture": "OS 2.0",
+      "tier": "Paid ($380)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/concept"
+    },
+    "2481": {
+      "name": "Horizon",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/horizon"
+    },
+    "2576": {
+      "name": "Shine",
+      "developer": "SalesHunterThemes",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Paid ($250)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/shine"
+    },
+    "2629": {
+      "name": "Tokyo",
+      "developer": "Truly Fine Pixels",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Paid ($320)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/tokyo"
+    },
+    "2684": {
+      "name": "Wonder",
+      "developer": "NETHYPE",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Paid ($390)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/wonder"
+    },
+    "2699": {
+      "name": "Trade",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/trade"
+    },
+    "2821": {
+      "name": "Sleek",
+      "developer": "FoxEcom",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Paid ($360)",
+      "themeStoreUrl": "https://themes.shopify.com/themes/sleek"
+    },
+    "3620": {
+      "name": "Pitch",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/pitch"
+    },
+    "3621": {
+      "name": "Atelier",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/atelier"
+    },
+    "3622": {
+      "name": "Fabric",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/fabric"
+    },
+    "3623": {
+      "name": "Dwell",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/dwell"
+    },
+    "3624": {
+      "name": "Heritage",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/heritage"
+    },
+    "3625": {
+      "name": "Ritual",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/ritual"
+    },
+    "3626": {
+      "name": "Savor",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/savor"
+    },
+    "3627": {
+      "name": "Tinker",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/tinker"
+    },
+    "3628": {
+      "name": "Vessel",
+      "developer": "Shopify",
+      "architecture": "Horizon Theme-Blocks (2025-2026)",
+      "tier": "Free Official",
+      "themeStoreUrl": "https://themes.shopify.com/themes/vessel"
+    }
   },
   "offStoreSchemaNames": {
-    "Shrine": { "vendor": "Shrine Solutions", "distribution": "Off-Store Direct" },
-    "Shrine Pro": { "vendor": "Shrine Solutions", "distribution": "Off-Store Direct" },
-    "Minimog": { "vendor": "FoxEcom", "distribution": "ThemeForest" },
-    "Ella": { "vendor": "HaloThemes", "distribution": "ThemeForest" },
-    "Kalles": { "vendor": "The4", "distribution": "ThemeForest" },
-    "Debutify": { "vendor": "Debutify Corp", "distribution": "Off-Store Direct" },
-    "Turbo": { "vendor": "Out of the Sandbox", "distribution": "Off-Store Direct" },
-    "Flex": { "vendor": "Out of the Sandbox", "distribution": "Off-Store Direct" },
-    "Wokiee": { "vendor": "p-themes", "distribution": "ThemeForest" },
-    "Fastor": { "vendor": "RoarTheme", "distribution": "ThemeForest" },
-    "Booster": { "vendor": "Booster Theme", "distribution": "Off-Store Direct" },
-    "Shella": { "vendor": "MPIThemes", "distribution": "ThemeForest" }
+    "shrine pro": {
+      "name": "Shrine Pro DTC Theme",
+      "vendor": "Shrine Solutions",
+      "price": "$299+"
+    },
+    "shrine": {
+      "name": "Shrine DTC Theme",
+      "vendor": "Shrine Solutions",
+      "price": "$149+"
+    },
+    "ella": {
+      "name": "Ella (ThemeForest Shopify)",
+      "vendor": "HaloThemes",
+      "price": "$89"
+    },
+    "minimog": {
+      "name": "Minimog Next-Gen OS 2.0",
+      "vendor": "FoxEcom",
+      "price": "$88"
+    },
+    "kalles": {
+      "name": "Kalles Clean Versatile",
+      "vendor": "The4",
+      "price": "$89"
+    },
+    "ecomus": {
+      "name": "Ecomus High-Converting",
+      "vendor": "The4",
+      "price": "$79"
+    },
+    "unsen": {
+      "name": "Unsen Multipurpose OS 2.0",
+      "vendor": "The4",
+      "price": "$79"
+    },
+    "gecko": {
+      "name": "Gecko Responsive Shopify",
+      "vendor": "The4",
+      "price": "$99"
+    },
+    "basel": {
+      "name": "Basel Minimal E-Commerce",
+      "vendor": "The4",
+      "price": "$99"
+    },
+    "wokiee": {
+      "name": "Wokiee Multipurpose",
+      "vendor": "p-themes",
+      "price": "$79"
+    },
+    "fastor": {
+      "name": "Fastor Multipurpose",
+      "vendor": "RoarTheme",
+      "price": "$56"
+    },
+    "porto": {
+      "name": "Porto Shopify Edition",
+      "vendor": "Obest",
+      "price": "$99"
+    },
+    "shella": {
+      "name": "Shella Fashion Theme",
+      "vendor": "MPIThemes",
+      "price": "$59"
+    },
+    "lumia": {
+      "name": "Lumia Modern Store",
+      "vendor": "BigSteps",
+      "price": "$69"
+    },
+    "avone": {
+      "name": "Avone Multipurpose OS 2.0",
+      "vendor": "AdornThemes",
+      "price": "$89"
+    },
+    "optimal": {
+      "name": "Optimal Multipurpose",
+      "vendor": "AdornThemes",
+      "price": "$79"
+    },
+    "hongo": {
+      "name": "Hongo Modern Shopify",
+      "vendor": "ThemeZaa",
+      "price": "$79"
+    },
+    "vendy": {
+      "name": "Vendy Fashion Theme",
+      "vendor": "Zemez",
+      "price": "$69"
+    },
+    "roxxe": {
+      "name": "Roxxe Responsive Theme",
+      "vendor": "Zemez",
+      "price": "$69"
+    },
+    "debutify": {
+      "name": "Debutify Conversion Theme",
+      "vendor": "Debutify",
+      "price": "Freemium"
+    },
+    "booster": {
+      "name": "Booster Conversion Theme",
+      "vendor": "Booster",
+      "price": "$249+"
+    },
+    "turbo": {
+      "name": "Turbo Performance Theme",
+      "vendor": "Out of the Sandbox",
+      "price": "$425"
+    },
+    "flex": {
+      "name": "Flex Customizer Theme",
+      "vendor": "Out of the Sandbox",
+      "price": "$495"
+    },
+    "superstore": {
+      "name": "Superstore High-Volume",
+      "vendor": "Out of the Sandbox",
+      "price": "$360"
+    }
   },
   "wordpressParentFrameworks": {
-    "astra": { "name": "Astra", "bodyClasses": ["ast-desktop", "ast-separate-container", "ast-plain-container"] },
-    "hello-elementor": { "name": "Hello Elementor", "bodyClasses": ["elementor-default", "hello-elementor"] },
-    "divi": { "name": "Divi (Elegant Themes)", "bodyClasses": ["et_divi_theme", "et-db"] },
-    "generatepress": { "name": "GeneratePress", "bodyClasses": ["generatepress", "gp-premium"] },
-    "kadence": { "name": "Kadence WP", "bodyClasses": ["kadence-wp", "kt-theme"] },
-    "blocksy": { "name": "Blocksy", "bodyClasses": ["ct-loading", "blocksy"] },
-    "oceanwp": { "name": "OceanWP", "bodyClasses": ["oceanwp-theme"] },
-    "flatsome": { "name": "Flatsome WooCommerce", "bodyClasses": ["flatsome", "ux-nav"] },
-    "woodmart": { "name": "WoodMart", "bodyClasses": ["woodmart-theme", "wd-page-wrapper"] },
-    "avada": { "name": "Avada (ThemeFusion)", "bodyClasses": ["fusion-body", "avada-responsive"] },
-    "bricks": { "name": "Bricks Builder", "bodyClasses": ["bricks-is-frontend"] },
-    "storefront": { "name": "WooCommerce Storefront", "bodyClasses": ["theme-storefront"] }
+    "astra": {
+      "name": "Astra",
+      "author": "Brainstorm Force",
+      "category": "Fast & Popular",
+      "bodyClasses": [
+        "ast-desktop",
+        "ast-separate-container",
+        "ast-plain-container"
+      ]
+    },
+    "hello-elementor": {
+      "name": "Hello Elementor",
+      "author": "Elementor",
+      "category": "Elementor Base",
+      "bodyClasses": [
+        "hello-elementor-default"
+      ]
+    },
+    "divi": {
+      "name": "Divi",
+      "author": "Elegant Themes",
+      "category": "Visual Builder",
+      "bodyClasses": [
+        "et_divi_theme",
+        "et_pb_pagebuilder_layout"
+      ]
+    },
+    "generatepress": {
+      "name": "GeneratePress",
+      "author": "Tom Usborne",
+      "category": "Lightweight Pro",
+      "bodyClasses": [
+        "generatepress"
+      ]
+    },
+    "kadence": {
+      "name": "Kadence WP",
+      "author": "Kadence",
+      "category": "Modern Blocks",
+      "bodyClasses": [
+        "kadence-wp",
+        "kt-theme"
+      ]
+    },
+    "oceanwp": {
+      "name": "OceanWP",
+      "author": "OceanWP",
+      "category": "Multipurpose",
+      "bodyClasses": [
+        "oceanwp-theme"
+      ]
+    },
+    "blocksy": {
+      "name": "Blocksy",
+      "author": "CreativeThemes",
+      "category": "Gutenberg Pro",
+      "bodyClasses": [
+        "blocksy"
+      ]
+    },
+    "avada": {
+      "name": "Avada",
+      "author": "ThemeFusion",
+      "category": "ThemeForest",
+      "bodyClasses": [
+        "fusion-body",
+        "avada-"
+      ]
+    },
+    "flatsome": {
+      "name": "Flatsome",
+      "author": "UX-Themes",
+      "category": "WooCommerce",
+      "bodyClasses": [
+        "theme-flatsome"
+      ]
+    },
+    "woodmart": {
+      "name": "WoodMart",
+      "author": "XTemos",
+      "category": "WooCommerce Pro",
+      "bodyClasses": [
+        "theme-woodmart",
+        "woodmart-"
+      ]
+    },
+    "porto": {
+      "name": "Porto",
+      "author": "P-THEMES",
+      "category": "WooCommerce",
+      "bodyClasses": [
+        "theme-porto"
+      ]
+    },
+    "salient": {
+      "name": "Salient",
+      "author": "ThemeNectar",
+      "category": "Creative Agency",
+      "bodyClasses": [
+        "nectar-auto-lightbox",
+        "material-skin"
+      ]
+    },
+    "newspaper": {
+      "name": "Newspaper",
+      "author": "tagDiv",
+      "category": "News/Magazine",
+      "bodyClasses": [
+        "td-md-is-",
+        "tagdiv"
+      ]
+    },
+    "betheme": {
+      "name": "Betheme",
+      "author": "muffingroup",
+      "category": "Multipurpose",
+      "bodyClasses": [
+        "betheme",
+        "mfn-"
+      ]
+    },
+    "enfold": {
+      "name": "Enfold",
+      "author": "Kriesi",
+      "category": "Business Suite",
+      "bodyClasses": [
+        "avia-"
+      ]
+    },
+    "bridge": {
+      "name": "Bridge",
+      "author": "QODE",
+      "category": "Creative",
+      "bodyClasses": [
+        "qode-theme-bridge"
+      ]
+    },
+    "the7": {
+      "name": "The7",
+      "author": "Dream-Theme",
+      "category": "Elementor Suite",
+      "bodyClasses": [
+        "the7-core"
+      ]
+    },
+    "neve": {
+      "name": "Neve",
+      "author": "ThemeIsle",
+      "category": "Fast Block Theme",
+      "bodyClasses": [
+        "neve-theme"
+      ]
+    },
+    "bricks": {
+      "name": "Bricks Builder",
+      "author": "Bricks",
+      "category": "Dev Visual Builder",
+      "bodyClasses": [
+        "bricks-is-frontend"
+      ]
+    },
+    "breakdance-zero-theme": {
+      "name": "Breakdance Builder",
+      "author": "Soflyy",
+      "category": "Visual Builder",
+      "bodyClasses": [
+        "breakdance"
+      ]
+    },
+    "spectra-one": {
+      "name": "Spectra One (FSE)",
+      "author": "Brainstorm Force",
+      "category": "Full Site Editing",
+      "bodyClasses": [
+        "spectra-one"
+      ]
+    },
+    "ollie": {
+      "name": "Ollie Block Theme",
+      "author": "Mike McAlister",
+      "category": "Full Site Editing",
+      "bodyClasses": [
+        "wp-theme-ollie"
+      ]
+    },
+    "frost": {
+      "name": "Frost Block Theme",
+      "author": "WP Engine",
+      "category": "Full Site Editing",
+      "bodyClasses": [
+        "wp-theme-frost"
+      ]
+    },
+    "twentytwentyfive": {
+      "name": "Twenty Twenty-Five",
+      "author": "WordPress.org",
+      "category": "Official Core FSE",
+      "bodyClasses": [
+        "wp-theme-twentytwentyfive"
+      ]
+    },
+    "twentytwentyfour": {
+      "name": "Twenty Twenty-Four",
+      "author": "WordPress.org",
+      "category": "Official Core FSE",
+      "bodyClasses": [
+        "wp-theme-twentytwentyfour"
+      ]
+    },
+    "twentytwentythree": {
+      "name": "Twenty Twenty-Three",
+      "author": "WordPress.org",
+      "category": "Official Core FSE",
+      "bodyClasses": [
+        "wp-theme-twentytwentythree"
+      ]
+    },
+    "storefront": {
+      "name": "Storefront",
+      "author": "Automattic",
+      "category": "Official Woo",
+      "bodyClasses": [
+        "theme-storefront"
+      ]
+    },
+    "shoptimizer": {
+      "name": "Shoptimizer",
+      "author": "CommerceGurus",
+      "category": "Fast WooCommerce",
+      "bodyClasses": [
+        "theme-shoptimizer"
+      ]
+    },
+    "botiga": {
+      "name": "Botiga WooCommerce",
+      "author": "aThemes",
+      "category": "Clean WooCommerce",
+      "bodyClasses": [
+        "theme-botiga"
+      ]
+    },
+    "rey": {
+      "name": "Rey Fashion WooCommerce",
+      "author": "ReyTheme",
+      "category": "DTC WooCommerce",
+      "bodyClasses": [
+        "theme-rey"
+      ]
+    },
+    "electro": {
+      "name": "Electro Electronics Store",
+      "author": "MadrasThemes",
+      "category": "Marketplace Woo",
+      "bodyClasses": [
+        "theme-electro"
+      ]
+    },
+    "martfury": {
+      "name": "Martfury Marketplace",
+      "author": "DrFuri",
+      "category": "Multi-Vendor Woo",
+      "bodyClasses": [
+        "theme-martfury"
+      ]
+    },
+    "uncode": {
+      "name": "Uncode Creative",
+      "author": "Undsgn",
+      "category": "Creative & Woo",
+      "bodyClasses": [
+        "uncode-body"
+      ]
+    },
+    "kalium": {
+      "name": "Kalium Agency",
+      "author": "Laborator",
+      "category": "Portfolio & Shop",
+      "bodyClasses": [
+        "kalium-body"
+      ]
+    },
+    "jupiterx": {
+      "name": "Jupiter X",
+      "author": "Artbees",
+      "category": "Elementor Suite",
+      "bodyClasses": [
+        "jupiterx"
+      ]
+    },
+    "soledad": {
+      "name": "Soledad Magazine & Blog",
+      "author": "PenciDesign",
+      "category": "Editorial / Blog",
+      "bodyClasses": [
+        "penci-body"
+      ]
+    },
+    "jnews": {
+      "name": "JNews Publishing",
+      "author": "Jegtheme",
+      "category": "News & Media",
+      "bodyClasses": [
+        "jnews"
+      ]
+    },
+    "houzez": {
+      "name": "Houzez Real Estate",
+      "author": "Favethemes",
+      "category": "Real Estate",
+      "bodyClasses": [
+        "houzez-theme"
+      ]
+    },
+    "listeo": {
+      "name": "Listeo Directory",
+      "author": "Purethemes",
+      "category": "Directory & Booking",
+      "bodyClasses": [
+        "theme-listeo"
+      ]
+    },
+    "voxel": {
+      "name": "Voxel Dynamic Framework",
+      "author": "27collective",
+      "category": "Dynamic Directory",
+      "bodyClasses": [
+        "vx-theme"
+      ]
+    }
   }
 }
