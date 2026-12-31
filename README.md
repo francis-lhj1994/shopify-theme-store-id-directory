@@ -139,7 +139,9 @@ console.log(unmaskShopifyHtml(sampleHtml));
 
 ## Companion Developer Tools & Guides
 
-- **[ThemeRadar Chrome Extension (Manifest V3, `activeTab` Only)](https://chromewebstore.google.com/detail/theme-detector-app-finder/cogphemnhdacnmidghkchippldoagkdn)** — Unmasks Shopify themes, 250-SKU public product CSVs, WordPress child/parent themes, `/wp-json/` plugin namespaces, and live `#HEX` brand color palettes in 1 click.
+- **[ThemeRadar Chrome Extension (Manifest V3, `activeTab` Only)](https://chromewebstore.google.com/detail/theme-detector-app-finder/cogphemnhdacnmidghkchippldoagkdn)** — Unmasks Shopify themes, 250-SKU public product CSVs, Top `#1–#6` Best-Sellers, WordPress child/parent themes, `/wp-json/` plugin namespaces, and live `#HEX` brand color palettes in 1 click.
+- **[Shopify Horizon Theme Detector (`#2481`, Atelier, Savor, Ritual, Vessel & Trade)](https://launchfastinco.com/themeradar/horizon-shopify-theme-detector)**
+- **[Shrine, Shrine Pro & Off-Store Shopify Theme Detector (`theme_store_id: null`)](https://launchfastinco.com/themeradar/shrine-shopify-theme-detector)**
 - **[Shopify Theme Detector & Live URL Unmasker](https://launchfastinco.com/themeradar/shopify-theme-detector)**
 - **[WordPress Child & Parent Theme Detector](https://launchfastinco.com/themeradar/wordpress-theme-detector)**
 - **[WordPress Plugin & `/wp-json/` Namespace Detector](https://launchfastinco.com/themeradar/wordpress-plugin-detector)**
